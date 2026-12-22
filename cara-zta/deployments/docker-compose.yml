@@ -1,0 +1,16 @@
+services:
+  cara-pdp:
+    build:
+      context: ..
+      dockerfile: deployments/Dockerfile
+    ports:
+      - "8080:8080"
+    command:
+      - "-addr=:8080"
+      - "-engine=P1_cara"
+      - "-fallback=0.5"
+      - "-extra-vars=100"
+      - "-extra-cons=250"
+    mem_limit: 512m
+    cpus: "2.0"
+

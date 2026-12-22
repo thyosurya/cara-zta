@@ -1,0 +1,54 @@
+﻿=== pilot2_s11.csv (300 rows) ===
+  Deterministic diffs (across 12 cols): 0
+  Time-ratio median |delta|: 0.0082, max |delta|: 0.0816 (across 40 cells)
+  Top 5 largest time-ratio shifts:
+    ('G1', '0.25', 'P1_closure'): main=0.472x -> rerun=0.390x (delta=-0.082x)
+    ('G1', '0.01', 'P1_closure'): main=0.449x -> rerun=0.381x (delta=-0.068x)
+    ('G1', '0.05', 'P1_closure'): main=0.413x -> rerun=0.355x (delta=-0.058x)
+    ('G1', '0.01', 'P1_budget'): main=0.370x -> rerun=0.315x (delta=-0.055x)
+    ('G1', '0.05', 'P1_budget'): main=0.379x -> rerun=0.339x (delta=-0.040x)
+=== pilot2_s12.csv (180 rows) ===
+  Deterministic diffs (across 12 cols): 0
+  Time-ratio median |delta|: 0.0231, max |delta|: 0.3108 (across 24 cells)
+  Top 5 largest time-ratio shifts:
+    ('G4h', '1', 'P1_budget'): main=2.330x -> rerun=2.020x (delta=-0.311x)
+    ('G4h', '0.5', 'P1_budget'): main=2.232x -> rerun=1.950x (delta=-0.282x)
+    ('G4h', '0.25', 'P1_budget'): main=1.098x -> rerun=0.933x (delta=-0.164x)
+    ('G4h', '0.25', 'P1_closure'): main=1.201x -> rerun=1.096x (delta=-0.106x)
+    ('G4h', '0.5', 'P1_closure'): main=1.451x -> rerun=1.556x (delta=+0.106x)
+=== pilot4_s13.csv (1800 rows) ===
+  Deterministic diffs (across 13 cols): 0
+  Time-ratio median |delta|: 0.0239, max |delta|: 0.0727 (across 30 cells)
+  Top 5 largest time-ratio shifts:
+    ('G3_d0.10', '0.05', 'P1_closure'): main=0.377x -> rerun=0.304x (delta=-0.073x)
+    ('G5_d0.40', '0.05', 'P1_closure'): main=0.509x -> rerun=0.463x (delta=-0.046x)
+    ('G3_d0.20', '0.05', 'P1_budget'): main=0.351x -> rerun=0.308x (delta=-0.042x)
+    ('G3_d0.20', '0.05', 'P1_closure'): main=0.416x -> rerun=0.374x (delta=-0.042x)
+    ('G5_d0.00', '0.05', 'P1_budget'): main=0.374x -> rerun=0.332x (delta=-0.042x)
+=== pilot5_ablation.csv (840 rows) ===
+  Deterministic diffs (across 15 cols): 0
+  Time-ratio median |delta|: 0.0077, max |delta|: 0.0484 (across 36 cells)
+  Top 5 largest time-ratio shifts:
+    ('G3_d0.20', '0.05', 'A1'): main=0.192x -> rerun=0.240x (delta=+0.048x)
+    ('G3_d0.20', '0.05', 'A3'): main=0.397x -> rerun=0.427x (delta=+0.030x)
+    ('G4_d0.20', '0.01', 'B1_per10s'): main=0.150x -> rerun=0.122x (delta=-0.028x)
+    ('G3_d0.20', '0.01', 'A3'): main=0.167x -> rerun=0.195x (delta=+0.028x)
+    ('G5_d0.20', '0.01', 'A0'): main=0.934x -> rerun=0.908x (delta=-0.025x)
+=== pilot5b_ablation_session.csv (840 rows) ===
+  Deterministic diffs (across 15 cols): 0
+  Time-ratio median |delta|: 0.0043, max |delta|: 0.0477 (across 36 cells)
+  Top 5 largest time-ratio shifts:
+    ('G3_d0.20', '0.01', 'A0'): main=0.394x -> rerun=0.346x (delta=-0.048x)
+    ('G4_d0.20', '0.05', 'A2'): main=0.238x -> rerun=0.270x (delta=+0.031x)
+    ('G5_d0.20', '0.05', 'A2'): main=0.364x -> rerun=0.391x (delta=+0.027x)
+    ('G3_d0.20', '0.01', 'A1'): main=0.110x -> rerun=0.090x (delta=-0.020x)
+    ('G5_d0.20', '0.05', 'B1_per10s'): main=0.150x -> rerun=0.167x (delta=+0.016x)
+=== s14_topologies.csv (1080 rows) ===
+  Deterministic diffs (across 15 cols): 0
+  Time-ratio median |delta|: 0.0086, max |delta|: 0.0398 (across 24 cells)
+  Top 5 largest time-ratio shifts:
+    ('T3_multiparent_dag', '0.25', 'P1_closure'): main=1.069x -> rerun=1.029x (delta=-0.040x)
+    ('T3_multiparent_dag', '0.05', 'P1_budget'): main=0.494x -> rerun=0.472x (delta=-0.022x)
+    ('T4_clustered', '0.25', 'P1_budget'): main=0.960x -> rerun=0.977x (delta=+0.017x)
+    ('T4_clustered', '0.05', 'P1_closure'): main=0.471x -> rerun=0.487x (delta=+0.017x)
+    ('T3_multiparent_dag', '0.01', 'P1_budget'): main=0.153x -> rerun=0.138x (delta=-0.015x)

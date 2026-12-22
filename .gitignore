@@ -1,0 +1,13 @@
+# Compiled binaries and executables
+cara-zta/bin/
+*.exe
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw per-run logs, k6 raw output dumps, transient VM state, and temporary debug audit traces
+cara-zta/experiments/results/*/raw/
+cara-zta/experiments/results/system_azure/azure_state.json
+**/dbg_audit*.jsonl

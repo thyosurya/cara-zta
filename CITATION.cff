@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, datasets, or experimental harness in your research, please cite it as below."
+title: "CARA-ZTA: Constraint-Aware Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices"
+type: software
+authors:
+  - family-names: "Martuah"
+    given-names: "Moh. Radithyo Surya"
+    affiliation: "Information Systems Study Program, Department of Informatics Engineering, Universitas Negeri Gorontalo"
+    email: "thyo.surya@gmail.com"
+repository-code: "https://github.com/thyosurya/cara-zta"
+license: "Apache-2.0"
+keywords:
+  - "zero trust architecture"
+  - "continuous authorization"
+  - "incremental constraint evaluation"
+  - "three-valued logic"
+  - "microservices"
+  - "session revocation"
+year: 2026
