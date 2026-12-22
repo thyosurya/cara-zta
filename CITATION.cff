@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, datasets, or experimental harness in your research, please cite it as below."
-title: "CARA-ZTA: Constraint-Aware Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices"
+title: "CARA-ZTA: Constraint-Aware Incremental Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices"
 type: software
 authors:
   - family-names: "Martuah"
     given-names: "Moh. Radithyo Surya"
+    orcid: "https://orcid.org/0009-0002-3274-8526"
     affiliation: "Information Systems Study Program, Department of Informatics Engineering, Universitas Negeri Gorontalo"
     email: "thyo.surya@gmail.com"
 repository-code: "https://github.com/thyosurya/cara-zta"

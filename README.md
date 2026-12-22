@@ -1,4 +1,4 @@
-# CARA-ZTA: Constraint-Aware Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices
+# CARA-ZTA: Constraint-Aware Incremental Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices
 
 [![Go Version](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Zero External Dependencies](https://img.shields.io/badge/Go_Dependencies-0-brightgreen)](#architecture--repository-layout)
@@ -224,7 +224,7 @@ If you use **CARA-ZTA**, its benchmark harness, or its empirical datasets in you
 ```bibtex
 @software{martuah2026carazta,
   author       = {Martuah, Moh. Radithyo Surya},
-  title        = {{CARA-ZTA}: Constraint-Aware Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices},
+  title        = {{CARA-ZTA}: Constraint-Aware Incremental Authorization Reevaluation for Risk-Adaptive Zero Trust Microservices},
   year         = {2026},
   publisher    = {GitHub},
   url          = {https://github.com/thyosurya/cara-zta}
