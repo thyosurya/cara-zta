@@ -1,6 +1,6 @@
 """
-Generate publication-grade 300 DPI figures for CARA-ZTA manuscript directly from
-verified empirical CSV datasets (Checklist P1 #9).
+Generate publication-grade 300 DPI figures for CARA-ZTA directly from
+verified empirical CSV datasets.
 """
 
 from pathlib import Path

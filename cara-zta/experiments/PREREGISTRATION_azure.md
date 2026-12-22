@@ -3,10 +3,10 @@
 Written BEFORE provisioning any Azure cloud VM, writing cloud orchestration scripts, or executing any Azure benchmark run.
 
 ## 1. Purpose & Addressed Validity Gap
-This follow-up cloud confirmation closes the final open infrastructure item (`P0 #3`) in `CARA_ZTA_Revision_Checklist.md` and `CARA_ZTA_Manuscript_IMRAD.md` (§3.4.1 / §5.5): eliminating shared physical CPU package, RAM bus contention, and local virtual loopback between the load generator and PDP server.
+This follow-up cloud confirmation closes the single-host infrastructure validity boundary by eliminating shared physical CPU package contention, RAM bus sharing, and local virtual loopback between the load generator and PDP server.
 
 ## 2. Cloud Topology & Resource Constraints (`eastasia`)
-Subscription policy on `Azure for Students` restricts deployments to 5 regions with a 6-vCPU regional quota and 4-vCPU per-family limit (`indonesiacentral` exposes 0 quota-eligible x64 D/E/F SKUs). Accordingly, both VMs are provisioned in **`eastasia`** inside a dedicated VNet/Subnet (`10.20.1.0/24`) with **Accelerated Networking enabled**:
+Under a 6-vCPU regional quota and 4-vCPU per-family cap (Microsoft Azure for Students), both VMs are provisioned in **`eastasia`** inside a dedicated VNet/Subnet (`10.20.1.0/24`) with **Accelerated Networking enabled**:
 1. **PDP Server VM (`cara-pdp-srv`):** `Standard_D2s_v4` (`2 vCPU, 8 GB RAM`, x64, Ubuntu 24.04 LTS, Linux kernel cgroup v2).
    - Executes `authorization-server-linux` (`GOOS=linux GOARCH=amd64`, standard Linux `GOMAXPROCS`) confined per run in an isolated systemd scope via `sudo systemd-run --scope -p CPUQuota=200% -p MemoryMax=512M -p MemorySwapMax=0`, strictly matching `deployments/docker-compose.yml` (`cpus: "2.0", mem_limit: 512m`) while recording kernel `cpu.stat` (`usage_usec`, `nr_throttled`, `throttled_usec`) and `memory.peak`.
 2. **Load Generator VM (`cara-k6-client`):** `Standard_D4ds_v4` (`4 vCPU, 16 GB RAM`, x64, Ubuntu 24.04 LTS, native Linux `k6`).
@@ -25,5 +25,5 @@ Minimum exact two-sided Wilcoxon signed-rank $p$-value: $p = 2 / 2^{10} \approx 
 ## 4. Inclusion, Exclusion & Cleanup Rules
 - All runs are retained unless a server crash, cgroup setup failure, or missing `k6` JSON summary occurs (any failure is logged explicitly, never dropped silently).
 - Analysis uses `cmd/sysanalyze` with run-level paired summaries (`n = 10`).
-- Existing `E5_cgroup` (WSL2) and `E4a` (Windows host) datasets remain preserved as separate platform regimes for transparent cross-environment comparison.
+- Local Windows host (`E1–E4c`) datasets remain preserved as a separate single-host regime for cross-environment comparison alongside the dedicated two-VM Azure confirmation (`E5_azure`, `E4a_azure`).
 - Upon downloading all CSVs, stats, and metadata into `cara-zta/experiments/results/system_azure/`, `rg-cara-zta-exp` is deleted immediately (`az group delete --yes`).

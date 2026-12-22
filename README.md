@@ -77,7 +77,7 @@ All claims in the accompanying study are backed by preregistered, four-layer exp
         ├── PREREGISTRATION_*.md             # Written preregistration protocols (security, ablation, S13, S14, E1–E5)
         ├── datasets/                        # Generated D1 (100%), D2 (75%), D3 (50%) completeness CSVs
         ├── k6/                              # k6 HTTP load script, local PowerShell & Azure SSH/cgroup runners
-        ├── scripts/                         # Publication figure generator & rerun validation scripts
+        ├── scripts/                         # Publication figure generator (300 DPI)
         └── results/                         # Aggregated per-run CSVs, environment metadata & statistical reports
 ```
 
@@ -199,6 +199,12 @@ python cara-zta/experiments/scripts/generate_figures.py
 ```
 
 This deterministically regenerates `figures/fig1_architecture.png` through `figures/fig8_e5_azure.png` directly from the empirical CSV files under `cara-zta/experiments/results/`.
+
+---
+
+## Acknowledgments
+
+No external grant funding was received for this study. The author gratefully acknowledges **Microsoft** for providing cloud computing credits through the **Microsoft Azure for Students** program, which enabled the provisioning of physically isolated multi-VM Linux testbeds for empirical cloud experimentation, validation, and synthesis in this research.
 
 ---
 

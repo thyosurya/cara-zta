@@ -1,3 +1,0 @@
-﻿"engine","k6_exit","achieved_iter_rps","iterations","dropped_iterations","http_err_rate","http_p50_ms","http_p95_ms","http_p99_ms","event_p95_ms","event_p99_ms","evals_delta","cpu_delta_s","heap_start_mb","heap_end_mb","sys_end_mb","goroutines_end"
-"B3_full","0","999.65","60009","0","0","0.65","3.948","7.92","4.287","8.18","15329652","32.8594","30.97","20.48","60.33","6"
-"P1_cara","0","999.99","60001","0","0","0.575","3.004","6.001","2.97","5.216","159585","23.1406","42.3","36.67","76.77","6"

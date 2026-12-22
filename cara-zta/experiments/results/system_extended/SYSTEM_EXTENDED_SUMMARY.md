@@ -52,12 +52,12 @@ Confirmatory finding: under `GOMAXPROCS=2`, `B3_full` saturates CPU starting at 
 ## E3 — Fine Sweep (`1 <= K < 10`) & Exact Fallback Trigger Isolation (`G5`, `500` RPS, `n = 10`)
 Full statistical table: `e3_stats.md` (`e3_broad_h5.csv`, 240 runs, 12 stages).
 
-- **Track A (`SKIP_ATTRS=1,35,202,234`, Indexed Attributes, Plan §6.4 Condition 2):**
+- **Track A (`SKIP_ATTRS=1,35,202,234`, Indexed Attributes, `ClosureBound` Cutoff):**
   - **`K=0..10` (`K ∈ {0, 1, 2, 5, 8, 10}`):** `k6_fallback_rate = 0.0000` across all `60` `P1_cara` runs (`60` pairs, and `80` pairs through `K=65`); `Evals` scales monotonically from `0.062x` (`K=0`, $p=0.0020$) -> `0.066x` (`K=1`, $p=0.0020$) -> `0.075x` (`K=2`) -> `0.106x` (`K=5`) -> `0.112x` (`K=8`) -> `0.121x` (`K=10`, $p=0.0020$); `Solver Sum` stays `0.204x–0.499x` ($p \le 0.0098$).
   - **`K=40` & `K=65` (`|Closure| = 155` and `253 <= 0.5*507 = 253.5`):** Remains `100%` incremental (`k6_fallback_rate = 0.0000`, `Evals = 0.343x` and `0.526x`, $p=0.0020$). Crucially, right at **`K=65`**, heap-propagation overhead raises `Solver Sum` slightly above full scan (`1.187x`, `366.18` vs `309.97 ms`, $p=0.0039$), empirically validating a conservative `FallbackRatio = 0.5` cutoff.
   - **`K=66..200` (`|Closure| = 256..473 > 253.5`):** Transitions instantaneously at **`K=66`** (`|Closure|=256/507=0.505`) to **`k6_fallback_rate = 1.0000`** (`Evals = 1.032x`, `1.014x`, `0.993x`), tracking `B3_full` HTTP/event p95 closely (`1.025x–1.109x`).
-- **Track B (`U002_unindexed`, sequential `attr_0, attr_1`, Plan §6.4 Condition 3):**
-  - Including `attr_1` (`!graph.Knows("attr_1")`) triggers **`k6_fallback_rate = 1.0000`** (`10/10` runs) despite `|Closure|=3`, confirming Condition 3 (conservative `FULL` solve under incomplete dependency metadata) independently of closure size.
+- **Track B (`U002_unindexed`, sequential `attr_0, attr_1`, Unindexed-Attribute Fallback Rule):**
+  - Including `attr_1` (`!graph.Knows("attr_1")`) triggers **`k6_fallback_rate = 1.0000`** (`10/10` runs) despite `|Closure|=3`, confirming conservative `FULL` fallback under incomplete dependency metadata independently of closure size.
 
 ---
 

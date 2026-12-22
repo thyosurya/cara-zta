@@ -2,7 +2,7 @@
 
 Written BEFORE running `cmd/bench -scenario ablation`.
 
-## 1. Operational Definitions of Variants (Plan §9.2 & §12)
+## 1. Operational Definitions of Variants
 
 All engines share the same CSP model, policy (`RiskThreshold = 40`, `MinCoverage = 0.3`, `ActiveSession = true`), and `FallbackRatio = 0.5` (`ClosureBound`). `B3_full` (merged B2/B3) serves as the exact full-solve reference oracle at every update step.
 
