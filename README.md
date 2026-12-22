@@ -204,7 +204,7 @@ This deterministically regenerates `figures/fig1_architecture.png` through `figu
 
 ## Acknowledgments
 
-No external grant funding was received for this study. The author gratefully acknowledges **Microsoft** for providing cloud computing credits through the **Microsoft Azure for Students** program, which enabled the provisioning of physically isolated multi-VM Linux testbeds for empirical cloud experimentation, validation, and synthesis in this research.
+No external institutional grant funding was received for this study. The author gratefully acknowledges **Microsoft** for providing cloud computing credits through the **Microsoft Azure for Students** program, which enabled the provisioning of physically isolated multi-VM Linux testbeds for empirical cloud experimentation, validation, and synthesis in this research. The author also thanks **M.R.T.** for personal material support throughout this research.
 
 ---
 
